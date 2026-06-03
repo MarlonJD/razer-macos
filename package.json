@@ -5,6 +5,8 @@
   "license": "GPL-2.0-only",
   "main": "src/main/index.js",
   "scripts": {
+    "chroma": "node src/chroma-lite/cli/chromaCli.js",
+    "test:chroma": "node tests/chroma-lite/run-tests.js",
     "dev": "electron-webpack dev",
     "compile": "electron-webpack",
     "dist": "yarn compile && electron-builder",
